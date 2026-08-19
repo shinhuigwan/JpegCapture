@@ -1,0 +1,7 @@
+.agents/
+.codex/
+work/*.pdb
+work/*.tmp
+*.user
+*.suo
+
